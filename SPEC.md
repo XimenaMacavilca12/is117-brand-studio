@@ -8,7 +8,7 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 - Stage: BRAND-001 kept; merged into `main` by [PR #2](https://github.com/XimenaMacavilca12/is117-brand-studio/pull/2).
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Scope, brand direction, wordmark, and two ethical page applications agreed; learner chose to keep the visual slice as shown. Merge is verified; the site is not published.
+- Status: Scope, brand direction, wordmark, and two ethical page applications agreed; learner chose to keep the visual slice as shown. Merge is verified; the storefront and Research page are published.
 - Next step: Confirm whether the learner's wearer-first idea should become a short brand story; scope is not yet agreed.
 
 ## Product boundary
@@ -19,13 +19,21 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
 
-| Tiny card                             | Primary audience                                                                | Secondary audience                                  |
-| ------------------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------- |
-| Person in a concrete situation        | Someone choosing what to wear day to day                                        | Not chosen yet                                      |
-| Goal or meaning they seek             | Fashionable everyday clothes in plain, solid colors without words               | Wants a simple tee to feel more expressive          |
-| Concern before choosing               | Avoiding bold statements and text                                               | Not chosen yet                                      |
-| What the page should help them decide | Whether this white tee fits their simple everyday style (provisional inference) | Not chosen yet                                      |
-| Evidence or assumption                | Learner's stated preference; audience assumption, not validated                 | Learner approved an AI-proposed need; not validated |
+| Tiny card                             | Primary audience                                                                | Secondary audience                                                                     |
+| ------------------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Person in a concrete situation        | Someone choosing what to wear day to day                                        | Someone dressing for a casual outing with friends, using layers and accessories        |
+| Goal or meaning they seek             | Fashionable everyday clothes in plain, solid colors without words               | A simple white tee that leaves room for personal style through the rest of the outfit  |
+| Concern before choosing               | Avoiding bold statements and text                                               | The shirt looking too basic or being hard to picture with their own clothes            |
+| What the page should help them decide | Whether this white tee fits their simple everyday style (provisional inference) | How the tee works with jackets, jewelry, and accessories, using a clear outfit example |
+| Evidence or assumption                | Learner's stated preference; audience assumption, not validated                 | Working shopper assumption; no interviews or partner validation recorded               |
+
+The everyday wearer remains the primary audience. The expressive dresser provides a contrasting need for checking the same page.
+
+## Research review status
+
+- [Published Research record](https://ximenamacavilca12.github.io/is117-brand-studio/research.html): Zara, Uniqlo, and Target comparison, two positions, audience assumptions, and a proposed design check.
+- Partner review: waiting for feedback. No source walkthrough, audience explanation, reviewer retry, or review outcome has been recorded.
+- Next step: record the actual partner feedback in a project issue, explain the response, link any resulting change, and have the reviewer retry before closing it. If the delay continues, contact Professor Williams. No contact or review-request date is recorded here.
 
 ## Early brand brief
 
