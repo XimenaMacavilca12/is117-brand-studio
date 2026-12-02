@@ -4,7 +4,7 @@
 
 This project began as a working, deliberately neutral storefront. The audience, name, promise, logo, voice, and visual direction were developed through BRAND-001; [SPEC.md](SPEC.md) records the current decisions. The learner makes the choices; the agent helps explore, build, check, and revise them.
 
-**Current project status:** BRAND-001 is implemented, checked, and merged into `main`. The [published Research page](https://ximenamacavilca12.github.io/is117-brand-studio/research.html) is available. The research compares how Zara, Uniqlo, and Target present plain white T-shirts. Peer review is still pending.
+**Current project status:** BRAND-001 is implemented, checked, and merged into `main`. The [published Research page](https://ximenamacavilca12.github.io/is117-brand-studio/research.html) is available. The research compares how Zara, Uniqlo, and Target present plain white T-shirts. The second shopper profile is complete as an assumption; partner review is still pending.
 
 **A short record, visible to you:** your AI coach updates [LEARNING.md](LEARNING.md) with brief task-related explanations, observations and help received. It is AI-drafted, not a full transcript, and may be public with your repository. Review it and correct or remove excerpts before they are committed or pushed. Your instructor uses it alongside the project with this [simple three-part rubric](docs/assessment.md); the AI does not assign your grade.
 
