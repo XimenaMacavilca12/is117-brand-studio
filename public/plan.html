@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The IS117 Review 2 plan for the Consistency T-shirt store."
+    />
+    <title>Consistency — T-shirt plan</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="research.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a
+        class="brand-link"
+        href="index.html"
+        aria-label="Consistency storefront home"
+        ><img
+          class="wordmark"
+          src="assets/consistency-wordmark.svg"
+          alt="Consistency"
+          width="175"
+          height="26"
+      /></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link" href="plan.html" aria-current="page">Plan</a>
+        <a class="nav-link" href="index.html">Shop</a>
+        <a class="nav-link" href="styleguide.html">Style guide</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="page-hero wrap" aria-labelledby="plan-title">
+        <p class="eyebrow">Consistency / IS117 Review 2</p>
+        <h1 id="plan-title">T-shirt plan</h1>
+        <div class="hero-summary">
+          <p>
+            I’m planning two ways for the same shopper to buy the same white
+            tee. Both designs lead to a demo checkout.
+          </p>
+          <p>
+            <a href="research.html">Research</a> ·
+            <a href="index.html">Current storefront</a> ·
+            <a href="https://github.com/XimenaMacavilca12/is117-brand-studio"
+              >Project repository</a
+            >
+          </p>
+        </div>
+      </section>
+      <section class="guide-section wrap" aria-labelledby="design-title">
+        <div class="section-heading">
+          <h2 id="design-title">Shopper and designs</h2>
+        </div>
+        <div class="guide-content research-stack">
+          <article class="research-card">
+            <h3>Who I’m designing for</h3>
+            <p>
+              My shopper wants to look put together on a regular day and likes
+              solid colors without big logos or words. Consistency promises
+              simple everyday style with a relaxed, personal feel. I’d keep the
+              soft colors so the page has some personality and the shirt stays
+              simple.
+            </p>
+            <p>
+              Zara’s styling photos helped me see how an outfit can make a basic
+              tee feel more personal. Uniqlo’s product details and Target’s
+              visible price and size guidance gave me ideas for helping someone
+              decide quickly. These are observations from my research, and the
+              shopper profile is an assumption I can test.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Shop the tee</h3>
+            <p>
+              Show the product photo, the $28 demo price, and the size choices
+              together. The shopper picks a size, adds the tee to their bag, and
+              reviews the order. I’d use <strong>liking</strong> by mentioning
+              everyday situations like coffee catch-ups so the shopper can
+              picture wearing it.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>See how to style it</h3>
+            <p>
+              Start with a styling idea, like wearing the shirt with a muted
+              jacket or zip-up. That’s <strong>reciprocity</strong> because the
+              shopper gets a tip they can use without buying anything or signing
+              up. A “Choose a size” button leads to the same product controls
+              and checkout.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Comparison and tools</h3>
+            <p>
+              I’d put Shop the tee first for someone who already knows what they
+              want. The styling path helps that same shopper if they’re unsure
+              how they’d wear it. I’d keep the product, price, size choices, and
+              checkout the same so I can compare what happens when the
+              information appears in a different order.
+            </p>
+            <p>
+              I’d use HTML for the page and controls, the existing CSS for both
+              layouts, and JavaScript for the selected size, order summary, and
+              saved demo receipt. These tools fit the current store and can run
+              on GitHub Pages without a checkout server.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="guide-section wrap" aria-labelledby="stories-title">
+        <div class="section-heading">
+          <h2 id="stories-title">User stories and tests</h2>
+        </div>
+        <div class="guide-content research-stack">
+          <article class="research-card">
+            <h3>Find the price and sizes</h3>
+            <p>
+              As a shopper who already wants a plain tee, I want to see the
+              price and sizes so I can decide quickly.
+            </p>
+            <p>
+              <strong>Test.</strong> Open Shop the tee on a phone. Find the $28
+              demo price and sizes without opening the styling section.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Picture an outfit</h3>
+            <p>
+              As a shopper who thinks the tee might look too basic, I want an
+              outfit idea so I can picture it with clothes I own.
+            </p>
+            <p>
+              <strong>Test.</strong> Find the muted-layer tip and activate
+              “Choose a size.” Check that it leads to the same tee, price, and
+              sizes.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Review the order</h3>
+            <p>
+              As a shopper, I want to check my size and total before confirming
+              so I can catch mistakes.
+            </p>
+            <p>
+              <strong>Test.</strong> Try adding without a size and check that
+              the page explains what to do. Choose M and check that the summary
+              shows one white tee for $28.00. Change the size to L and check
+              that the size updates and the total stays $28.00.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Find the receipt again</h3>
+            <p>
+              As a shopper, I want to see the same demo receipt after refreshing
+              so I can tell my order was saved.
+            </p>
+            <p>
+              <strong>Test.</strong> Confirm a one-shirt order on GitHub Pages
+              using demo data. Write down the reference and $28.00 total. Reload
+              the confirmation page in the same browser and check that both
+              values match exactly.
+            </p>
+            <p>
+              On confirmation, JavaScript will generate the reference once and
+              save it with the item, size, quantity, and total in cents as JSON
+              in a project-specific localStorage key. On load, the confirmation
+              page will read that record and show the saved reference and total.
+              Reloading will only read the receipt.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="guide-section wrap" aria-labelledby="review-title">
+        <div class="section-heading">
+          <h2 id="review-title">React, AI review, and checks</h2>
+        </div>
+        <div class="guide-content research-stack">
+          <article class="research-card">
+            <h3>What I’d reuse</h3>
+            <p>
+              The
+              <a href="https://www.youtube.com/watch?v=8pDqJVdNa44"
+                >React documentary</a
+              >
+              shows how teams can build an interface from smaller reusable
+              pieces. Both shopping paths could share the same size picker and
+              order summary. The selected size is state. If I switch from M to
+              L, the summary should show L right away. I can use that idea in
+              plain JavaScript by keeping one selected-size value for both
+              paths.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>Review one decision at a time</h3>
+            <p>
+              I started by using AI to compare what the shopper should see
+              first. The draft uses a product-first path and a styling-first
+              path, with the same price and checkout so the comparison stays
+              focused. Next I’ll review the receipt storage steps on their own
+              and revise them against the reload test before asking for
+              implementation code.
+            </p>
+          </article>
+          <article class="research-card">
+            <h3>What I’ll check</h3>
+            <ul>
+              <li>
+                <strong>Keyboard.</strong> Use Tab, Shift+Tab, arrow keys, and
+                Enter or Space. Check for visible focus, a helpful missing-size
+                message, and access to the order review and receipt.
+              </li>
+              <li>
+                <strong>Phone.</strong> Try both paths at a 375-pixel viewport
+                in Chrome DevTools. Check text, tap targets, and whether
+                anything scrolls sideways.
+              </li>
+              <li>
+                <strong>Privacy.</strong> Use preset demo data without
+                collecting real names, emails, addresses, or payment details.
+                Inspect browser storage for the demo fields and provide a way to
+                clear the saved order.
+              </li>
+              <li>
+                <strong>Measurement.</strong> Use a stopwatch to time how long
+                it takes to reach order review with the requested size. Give
+                testers the same task and alternate which path they try first.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
