@@ -55,14 +55,38 @@ function historyList() {
     if (!orders.length) list.textContent = "No demo orders yet.";
     for (const order of orders) {
       const item = document.createElement("li");
-      item.textContent = describe(order);
+      const link = document.createElement("a");
+      link.href =
+        "compare.html?version=" +
+        (order.version === "B" ? "b" : "a") +
+        "#" +
+        encodeURIComponent(order.ref);
+      link.textContent = describe(order);
+      item.append(link);
       list.append(item);
     }
   } catch {
     list.textContent = "History unavailable. Check browser storage.";
   }
 }
-form.oninput = update;
+const draftKey = key + ".draft." + version;
+function saveDraft() {
+  try {
+    sessionStorage.setItem(
+      draftKey,
+      JSON.stringify({
+        size: form.elements.size.value,
+        quantity: qty.validity.valid ? qty.value : "1",
+      }),
+    );
+  } catch {
+    // Checkout can still work when temporary storage is unavailable.
+  }
+}
+form.oninput = () => {
+  update();
+  saveDraft();
+};
 form.onsubmit = (event) => {
   event.preventDefault();
   if (form.hidden) return;
@@ -93,6 +117,11 @@ form.onsubmit = (event) => {
       "Order not saved. Enable browser storage and try again.";
     return;
   }
+  try {
+    sessionStorage.removeItem(draftKey);
+  } catch {
+    // The order was already saved.
+  }
   window.history.replaceState(null, "", "#" + ref);
   show(order);
   historyList();
@@ -109,15 +138,30 @@ get("again").onclick = () => {
   location.reload();
 };
 form.reset();
+try {
+  const draft = JSON.parse(sessionStorage.getItem(draftKey));
+  if (draft) {
+    form.elements.size.value = draft.size;
+    qty.value = draft.quantity;
+    if (version === "B") get("choose").click();
+    get("draft").hidden = false;
+  }
+} catch {
+  // A missing draft leaves the default choices in place.
+}
 update();
 historyList();
-if (location.hash.startsWith("#TEE-")) {
-  try {
-    const saved = read().find(
-      (o) => o.ref === location.hash.slice(1) && o.version === version,
-    );
-    if (saved) show(saved);
-  } catch {
-    get("error").textContent = "Receipt unavailable.";
+function reopen() {
+  if (location.hash.startsWith("#TEE-")) {
+    try {
+      const saved = read().find(
+        (o) => o.ref === location.hash.slice(1) && o.version === version,
+      );
+      if (saved) show(saved);
+    } catch {
+      get("error").textContent = "Receipt unavailable.";
+    }
   }
 }
+window.addEventListener("hashchange", reopen);
+reopen();

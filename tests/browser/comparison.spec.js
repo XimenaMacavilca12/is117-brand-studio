@@ -39,3 +39,68 @@ test("same demo purchase in both versions survives reload", async ({
     await expect(page.locator("#orders li")).toHaveText(receipts);
   }
 });
+
+test("phone shoppers can reopen an earlier receipt after leaving checkout", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("/build.html#improve");
+  await page.locator('a[href="compare.html?version=a"]').first().click();
+  await page.getByLabel("L", { exact: true }).check();
+  await page.getByLabel("Quantity (1–10)").fill("2");
+  await page.getByText("Place demo order").click();
+  const receipt = await page.locator("#details").innerText();
+  expect(receipt).toContain("L × 2 · $56.00");
+  console.log(receipt);
+  await page.getByText("Shop again").click();
+  await page.getByRole("link", { name: "Order history" }).click();
+  await page.reload();
+  await expect(page.locator("#orders a")).toHaveText(receipt, {
+    timeout: 2000,
+  });
+  await page.locator("#orders a").click();
+  await expect(page.locator("#details")).toHaveText(receipt);
+  await page.reload();
+  await expect(page.locator("#details")).toHaveText(receipt);
+  await expect(page.locator("#orders li")).toHaveCount(1);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+  await page.getByRole("link", { name: "Build A/B" }).click();
+  await expect(page.getByRole("heading", { name: "Build A/B" })).toBeVisible();
+});
+test("B keeps the draft on a phone and clears it after confirmation", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("/compare.html?version=b");
+  await page.getByText("Choose a size ↓").click();
+  await page.getByLabel("L", { exact: true }).check();
+  await page.getByLabel("Quantity (1–10)").fill("2");
+  await page.reload();
+  await expect(page.locator("#draft")).toBeVisible();
+  await expect(page.locator("#summary")).toHaveText("L × 2 · Total $56.00");
+  await expect(page.locator("#orders li")).toHaveCount(0);
+  await page.getByText("Place demo order").click();
+  const order = await page.locator("#details").innerText();
+  console.log(order);
+  expect(order).toContain("Version B · White tee · L × 2 · $56.00");
+  await page.reload();
+  await expect(page.locator("#details")).toHaveText(order);
+  await page.getByText("Shop again").click();
+  await page.getByText("Choose a size ↓").click();
+  await expect(page.locator("#summary")).toHaveText(
+    "Select size × 1 · Total $28.00",
+  );
+  await page.getByRole("link", { name: "Order history" }).click();
+  await page.locator("#orders a").click();
+  await expect(page.locator("#details")).toHaveText(order);
+  await expect(page.locator("#orders li")).toHaveCount(1);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+});
