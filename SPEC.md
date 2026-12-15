@@ -97,3 +97,7 @@ Write a short result and link only evidence that exists. A passing browser check
 ## Later
 
 Potential follow-up, not scoped: a short brand story explaining that the wearer, not the shirt, should stand out and that a simple tee can leave room for self-expression. The learner's idea followed AI's example of a brand story. Agree its scope and add a new spec ID before implementation.
+
+## STORE-003 — Build A/B (#12)
+
+Compare direct shopping with a styling tip using one shared white tee checkout. Both versions must reject a missing size and quantities outside whole numbers 1–10, then recover the same reference and total on reload. See the [comparison and browser checks](public/build.html). Peer review is pending.

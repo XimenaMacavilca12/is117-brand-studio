@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto;
+  width: min(92%, 1100px);
+  background: #faf8f2;
+  color: #192949;
+  font:
+    1rem/1.6 system-ui,
+    sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+  padding: 1.4rem 0;
+  border-bottom: 1px solid #192949;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  align-items: center;
+  margin: 3rem 0;
+}
+
+.photo {
+  background: #e4e6da;
+  border-radius: 1rem;
+}
+
+.photo img {
+  width: 100%;
+  max-height: 540px;
+}
+
+h1,
+h2 {
+  font:
+    normal clamp(2.6rem, 6vw, 5rem)/1.08 Georgia,
+    serif;
+  margin: 1rem 0;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+small,
+legend {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem 0;
+  border-top: 1px solid #192949;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 1rem 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+fieldset label,
+input[type="number"] {
+  padding: 0.6rem;
+  border: 1px solid #586275;
+  border-radius: 0.35rem;
+  cursor: pointer;
+  font: inherit;
+}
+
+fieldset label:has(:checked) {
+  background: #ccd9c4;
+}
+
+input {
+  accent-color: #192949;
+}
+
+button,
+.cta {
+  display: inline-block;
+  padding: 1rem 1.4rem;
+  background: #192949;
+  color: white;
+  border: none;
+  border-radius: 0.4rem;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover,
+.cta:hover {
+  background: #394d72;
+}
+
+#summary {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#error {
+  color: #982521;
+}
+
+li {
+  margin: 0.8rem 0;
+}
+
+article {
+  padding: 2rem;
+  background: #d9dfce;
+  border-radius: 1rem;
+}
+
+article + article {
+  background: #e6ddea;
+}
+
+@media (width<=720px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+
+  .photo img {
+    max-height: 220px;
+  }
+
+  nav {
+    gap: 0.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+nav a:first-child {
+  margin-right: auto;
+}
