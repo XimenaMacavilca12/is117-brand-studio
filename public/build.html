@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Build A/B | Consistency</title>
+    <link rel="stylesheet" href="compare.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html"
+        ><img
+          src="assets/consistency-wordmark.svg"
+          width="165"
+          alt="Consistency home" /></a
+      ><a href="plan.html">Plan</a><a href="research.html">Research</a>
+    </nav>
+    <main>
+      <p><small>Consistency / Review 03</small></p>
+      <h1>Build A/B</h1>
+      <p>
+        Does a styling tip help someone buy a plain white tee? Both stores use
+        the same $28 tee, sizes, demo checkout and order history. Only the first
+        step changes.
+      </p>
+      <div class="grid">
+        <article>
+          <small>Version A / Product first</small>
+          <h2>Shop the tee</h2>
+          <p>Pick a size and quantity right beside the shirt.</p>
+          <a class="cta" href="compare.html?version=a">Shop version A →</a>
+        </article>
+        <article>
+          <small>Version B / Styling first</small>
+          <h2>See how to style it</h2>
+          <p>Try an outfit idea before choosing a size.</p>
+          <a class="cta" href="compare.html?version=b">Shop version B →</a>
+        </article>
+      </div>
+      <section>
+        <h2>Which would I launch?</h2>
+        <p>
+          My provisional pick is A. A shopper who knows their size can place the
+          order in one fewer step. B gives someone who is unsure how to wear the
+          tee a useful idea. I’d keep that tip optional in A. This choice is
+          based on the checkout steps, pending a classmate’s trial.
+        </p>
+      </section>
+      <section>
+        <h2>Same purchase, two receipts</h2>
+        <p>
+          Automated local Chromium check · December 14, 2026 · Demo Shopper · No
+          money collected
+        </p>
+        <ul>
+          <li>
+            A · Desktop width · White tee, M × 1 ·
+            <strong>TEE-283A9D1C · $28.00</strong>
+          </li>
+          <li>
+            B · Phone width · White tee, M × 1 ·
+            <strong>TEE-AC6F85CF · $28.00</strong>
+          </li>
+        </ul>
+        <p>
+          In both versions the test copied the receipt, reloaded the page and
+          matched the full receipt against the confirmation and order history.
+          Both orders appeared together after the second reload. Your browser
+          creates its own references.
+        </p>
+        <p>
+          Size L cost $28.00 for one and $56.00 for two. A missing size and
+          quantities of 0, 1.5 and 11 each showed an error and added no order.
+          Clearing browser storage removes local orders.
+        </p>
+      </section>
+      <section>
+        <h2>Classmate trial · Pending</h2>
+        <p>
+          Task for a reviewer to try without hints in each version: “Buy one
+          medium white tee with the demo details. Refresh the page and find the
+          order number and total.”
+        </p>
+        <p>
+          Next, record where the reviewer pauses and which layout they prefer.
+          Link their feedback, explain any changes and ask them to repeat the
+          task. No classmate result has been recorded yet.
+        </p>
+      </section>
+      <section>
+        <h2>Run the comparison</h2>
+        <p>
+          <a href="https://github.com/XimenaMacavilca12/is117-brand-studio"
+            >Repository</a
+          >
+          ·
+          <a
+            href="https://github.com/XimenaMacavilca12/is117-brand-studio/issues/12"
+            >Build issue #12</a
+          >
+          ·
+          <a
+            href="https://github.com/XimenaMacavilca12/is117-brand-studio/blob/main/tests/browser/comparison.spec.js"
+            >Browser test</a
+          >
+        </p>
+        <p>
+          Clone the repository. From its folder with Node.js 24, run
+          <code>npm ci</code> then <code>npm start</code>. Open
+          <code>http://localhost:5173/build.html</code>. To repeat the test, run
+          <code>npm run setup:browser</code> and
+          <code>npm run test:e2e -- comparison</code> in a second terminal.
+        </p>
+        <p>
+          AI helped build the shared checkout and write the browser test. The
+          test compares the displayed totals with the prices in the plan and
+          checks the stored results after reload.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

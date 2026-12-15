@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>White tee | Consistency</title>
+    <link rel="stylesheet" href="compare.css" />
+    <script src="compare.js" defer></script>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html"
+        ><img
+          src="assets/consistency-wordmark.svg"
+          width="165"
+          alt="Consistency home" /></a
+      ><a href="build.html">Build A/B</a><a href="#history">Order history</a>
+    </nav>
+    <main>
+      <div class="grid">
+        <div class="photo">
+          <img
+            src="assets/white-shirt.svg"
+            alt="Plain white short-sleeved crew neck T-shirt"
+          />
+        </div>
+        <div>
+          <small id="edition">01 / Shop the tee</small>
+          <h1>The white tee</h1>
+          <p id="price"></p>
+          <div id="tip" hidden>
+            <h2>See how to style it</h2>
+            <p>
+              Layer it under an open sage jacket. Roll the cuffs and add
+              straight-leg jeans to let the white neckline stand out.
+            </p>
+            <button type="button" id="choose">Choose a size ↓</button>
+          </div>
+          <form novalidate>
+            <fieldset>
+              <legend>Size</legend>
+              <label><input type="radio" name="size" value="S" /> S</label>
+              <label><input type="radio" name="size" value="M" /> M</label>
+              <label><input type="radio" name="size" value="L" /> L</label>
+              <label><input type="radio" name="size" value="XL" /> XL</label>
+            </fieldset>
+            <label for="qty">Quantity (1–10)</label>
+            <input id="qty" type="number" value="1" min="1" max="10" required />
+            <p id="summary" aria-live="polite"></p>
+            <p>Demo Shopper · No payment or shipping</p>
+            <p role="alert" id="error"></p>
+            <button type="submit">Place demo order</button>
+          </form>
+          <div id="receipt" tabindex="-1" hidden>
+            <h2>Order confirmed</h2>
+            <p id="details"></p>
+            <button type="button" id="again">Shop again</button>
+          </div>
+        </div>
+      </div>
+      <section id="history">
+        <h2>Order history</h2>
+        <p>
+          Saved in this browser on this device. Both versions share this list.
+        </p>
+        <ul id="orders"></ul>
+      </section>
+    </main>
+  </body>
+</html>
