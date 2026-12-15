@@ -37,6 +37,14 @@
             <button type="button" id="choose">Choose a size ↓</button>
           </div>
           <form novalidate>
+            <p>
+              <strong>Demo checkout</strong> · Only size and quantity are
+              needed. No name, address or payment details.
+            </p>
+            <p id="draft" hidden>
+              We restored your choices in this tab. No order has been placed
+              yet.
+            </p>
             <fieldset>
               <legend>Size</legend>
               <label><input type="radio" name="size" value="S" /> S</label>
@@ -47,7 +55,7 @@
             <label for="qty">Quantity (1–10)</label>
             <input id="qty" type="number" value="1" min="1" max="10" required />
             <p id="summary" aria-live="polite"></p>
-            <p>Demo Shopper · No payment or shipping</p>
+
             <p role="alert" id="error"></p>
             <button type="submit">Place demo order</button>
           </form>
@@ -61,7 +69,8 @@
       <section id="history">
         <h2>Order history</h2>
         <p>
-          Saved in this browser on this device. Both versions share this list.
+          Saved in this browser on this device. Select an order to reopen its
+          receipt. Both versions share this list.
         </p>
         <ul id="orders"></ul>
       </section>

@@ -13,7 +13,8 @@
           src="assets/consistency-wordmark.svg"
           width="165"
           alt="Consistency home" /></a
-      ><a href="plan.html">Plan</a><a href="research.html">Research</a>
+      ><a href="#improve">Improve</a><a href="plan.html">Plan</a
+      ><a href="research.html">Research</a>
     </nav>
     <main>
       <p><small>Consistency / Review 03</small></p>
@@ -40,10 +41,11 @@
       <section>
         <h2>Which would I launch?</h2>
         <p>
-          My provisional pick is A. A shopper who knows their size can place the
+          My initial pick was A. A shopper who knows their size can place the
           order in one fewer step. B gives someone who is unsure how to wear the
-          tee a useful idea. I’d keep that tip optional in A. This choice is
-          based on the checkout steps, pending a classmate’s trial.
+          tee a useful idea. I’d keep that tip optional in A. The
+          <a href="#improve">launch decision</a> below reflects the later
+          review.
         </p>
       </section>
       <section>
@@ -74,17 +76,65 @@
           Clearing browser storage removes local orders.
         </p>
       </section>
-      <section>
-        <h2>Classmate trial · Pending</h2>
+      <section id="improve">
+        <small>Review 04 / December 15, 2026</small>
+        <h2>Improve</h2>
         <p>
-          Task for a reviewer to try without hints in each version: “Buy one
-          medium white tee with the demo details. Refresh the page and find the
-          order number and total.”
+          <strong>Launch choice · Version B.</strong> I originally favored A for
+          speed. I’d launch B because the styling tip gives shoppers an idea for
+          wearing the tee, and my classmate completed checkout and found the
+          saved order in B. I haven’t timed both layouts with the same person.
         </p>
         <p>
-          Next, record where the reviewer pauses and which layout they prefer.
-          Link their feedback, explain any changes and ask them to repeat the
-          task. No classmate result has been recorded yet.
+          <a class="cta" href="compare.html?version=b">Try version B →</a>
+          <a href="compare.html?version=a">Compare version A</a>
+        </p>
+        <h3>What slowed the shopper down?</h3>
+        <p>
+          My classmate said entering information took the most time. The rest
+          went smoothly. On their earlier retry, the page refreshed and they
+          found the same order number and total.
+        </p>
+        <h3>What changed?</h3>
+        <p>
+          Both checkouts now say up front that only size and quantity are
+          needed. A refresh in the same tab restores those choices, so shoppers
+          can finish without starting over. Placing the order clears the draft.
+          I also made each order in history a link back to its receipt.
+        </p>
+        <h3>What I checked</h3>
+        <p>
+          Three automated Chromium tests passed. At a 375-pixel phone width, B
+          kept size L and quantity 2 through a reload. The confirmed order
+          <strong>TEE-B47C2631 · $56.00</strong> matched after refresh and
+          reopened from history with just one saved order. Both layouts fit the
+          phone width. The tests also covered invalid entries, both store paths
+          and the return link to Build A/B.
+        </p>
+        <p>
+          <strong>Next review.</strong> The earlier retry came before these
+          changes. The same classmate still needs to repeat the task on the
+          updated B and confirm whether entering information is easier.
+        </p>
+        <p>
+          <a
+            href="https://github.com/XimenaMacavilca12/is117-brand-studio/issues/14"
+            >Peer notes and retry request #14 (owner summary)</a
+          >
+          ·
+          <a href="https://github.com/XimenaMacavilca12/is117-brand-studio"
+            >Repository</a
+          >
+          ·
+          <a
+            href="https://github.com/XimenaMacavilca12/is117-brand-studio/blob/main/public/compare.js"
+            >Checkout fix</a
+          >
+          ·
+          <a
+            href="https://github.com/XimenaMacavilca12/is117-brand-studio/blob/main/tests/browser/comparison.spec.js"
+            >Browser checks</a
+          >
         </p>
       </section>
       <section>
