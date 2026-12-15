@@ -1,5 +1,7 @@
 # IS117 Brand Studio
 
+**Final website:** [Consistency — Quiet style, your way](https://claude.ai/artifact/54jPriKMe7u5ixZ7ydKRCj). The GitHub Pages site and Research page below stay as they were.
+
 **The same white T-shirt can carry very different meanings.** Develop a brand for it with an AI collaborator, then make those decisions visible in a professional website and a live style guide.
 
 This project began as a working, deliberately neutral storefront. The audience, name, promise, logo, voice, and visual direction were developed through BRAND-001; [SPEC.md](SPEC.md) records the current decisions. The learner makes the choices; the agent helps explore, build, check, and revise them.
